@@ -1,0 +1,11 @@
+{
+  "name": "my-ai-tester",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "shop": "node bookshop/server.js",
+    "test": "playwright test"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": { "@playwright/test": "^1.65.2" }
+}
